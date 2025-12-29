@@ -1,0 +1,30 @@
+.modal-form {
+    padding: 1.5rem;
+  }
+  
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+  
+  .form-input.error {
+    border-color: var(--danger-color);
+  }
+  
+  .error-message {
+    display: block;
+    margin-top: 0.25rem;
+    color: var(--danger-color);
+    font-size: 0.875rem;
+  }
+  
+  @media (max-width: 640px) {
+    .form-row {
+      grid-template-columns: 1fr;
+    }
+    
+    .modal-content {
+      margin: 1rem;
+    }
+  }
